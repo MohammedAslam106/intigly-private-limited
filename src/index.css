@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+
+@layer base{
+  .fire{
+    @apply bg-red-400  text-white uppercase font-bold
+  }
+  .water{
+    @apply bg-cyan-400 text-white uppercase font-bold
+  }
+
+  .grass{
+    @apply bg-green-400 text-white uppercase font-bold
+  }
+
+  .poison{
+    @apply bg-violet-400 text-white uppercase font-bold
+  }
+
+  .flying{
+    @apply bg-slate-300 text-white uppercase font-bold
+  }
+
+  .bug{
+    @apply bg-slate-600 text-white uppercase font-bold
+  }
+
+  .normal{
+    @apply bg-emerald-200 text-white uppercase font-bold
+  }
+
+  .ground{
+    @apply bg-amber-800 text-white uppercase font-bold
+  }
+
+  .fighting{
+    @apply bg-red-700 text-white uppercase font-bold
+  }
+
+  .electric{
+    @apply bg-yellow-300 text-white uppercase font-bold
+  }
+
+  .fairy{
+    @apply bg-pink-300 text-white uppercase font-bold
+  }
+
+  .psychic{
+    @apply bg-indigo-600 text-white uppercase font-bold
+  }
+
+  .rock{
+    @apply bg-stone-500 text-white uppercase font-bold
+  }
+
+  .steel{
+    @apply bg-zinc-400 text-white uppercase font-bold
+  }
+
+  .ice{
+    @apply bg-cyan-200 text-white uppercase font-bold
+
+  }
+
+  .ghost{
+    @apply bg-fuchsia-950 text-white uppercase font-bold
+  }
+
+  .dragon{
+    @apply bg-red-900 text-white uppercase font-bold
+  }
+
+  .dark{
+    @apply bg-gray-950 text-white uppercase font-bold
+  }
+
+  button{
+    @apply hover:cursor-pointer
+  }
+}
